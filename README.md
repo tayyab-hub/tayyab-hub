@@ -31,7 +31,7 @@ I'm looking for a **Software Engineering, Full-Stack or Backend internship from 
   <a href="#slipflow"><img src="assets/cards/slipflow.svg" width="49%" alt="SlipFlow — offline order-to-production desktop app. Windows v1.0.0. Electron, React, TypeScript, SQLite."></a>
 </p>
 <p>
-  <a href="#scamguard"><img src="assets/cards/scamguard.svg" width="49%" alt="SCAMGUARD — multi-modal scam analysis team capstone. In development. React, TypeScript, FastAPI, PostgreSQL."></a>
+  <a href="#scamguard"><img src="assets/cards/scamguard.svg" width="49%" alt="SCAMGUARD — multi-modal scam analysis solo capstone. In development. React, TypeScript, FastAPI, PostgreSQL."></a>
   <a href="#mckl-mart"><img src="assets/cards/mckl-mart.svg" width="49%" alt="MCKL Mart — e-commerce web application coursework. Live demo. PHP, MariaDB, JavaScript, PDO."></a>
 </p>
 
@@ -76,11 +76,11 @@ Turns TikTok Shop, Shopee and Lazada order exports into reviewed production inst
 
 ### SCAMGUARD
 
-**Multi-modal scam analysis platform** · Team capstone, in development
+**Multi-modal scam analysis platform** · Solo capstone, in development
 
 Evaluates suspicious messages, URLs, phone numbers and QR codes, explains the warning signals, states its uncertainty, and keeps each user's analysis history private.
 
-- **My contribution:** frontend and backend workflows for input handling, authentication and session protection, private history and risk explanations, plus automated backend, frontend and browser tests and the Vercel / Render / PostgreSQL deployment.
+- **Built on my own:** frontend and backend workflows for input handling, authentication and session protection, private history and risk explanations, plus automated backend, frontend and browser tests and the Vercel / Render / PostgreSQL deployment.
 
 [**Live prototype**](https://scamguard-my.vercel.app/) (account required) · [Source](https://github.com/tayyab-hub/scamguard-my) · [Architecture](https://github.com/tayyab-hub/scamguard-my/blob/main/docs/ARCHITECTURE.md) · [Limitations](https://github.com/tayyab-hub/scamguard-my/blob/main/docs/LIMITATIONS.md)
 
@@ -123,7 +123,7 @@ A store flow from browsing to a database-backed order: search and category filte
 
 **Diploma in Computer Science** · Methodist College Kuala Lumpur (MCKL) · 2025 – present · **CGPA 3.49 / 4.00**
 
-- **Dean's List, twice** — semester GPAs of 3.82 and 3.80.
+- **Dean's List, twice** — semester GPAs of 3.61 and 3.84.
 - Coursework: web development, data structures, object-oriented development (Java, Spring Boot), database systems, cloud computing (AWS), human-computer interaction, data analytics (SAS Viya).
 - **MoneyPersona** — Java Android coursework app with XML layouts, SharedPreferences persistence, validation, unit and instrumented tests.
 
